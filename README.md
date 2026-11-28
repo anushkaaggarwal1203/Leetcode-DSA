@@ -197,6 +197,7 @@
 | [2413-smallest-even-multiple](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2469-convert-the-temperature) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
+| [3783-mirror-distance-of-an-integer](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3959-check-good-integer) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
