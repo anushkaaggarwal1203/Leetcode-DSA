@@ -32,6 +32,7 @@
 | [0234-palindrome-linked-list](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0832-flipping-an-image](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0832-flipping-an-image) |
 | [1768-merge-strings-alternately](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1768-merge-strings-alternately) |
 | [3794-reverse-string-prefix](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -92,6 +93,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0832-flipping-an-image](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0832-flipping-an-image) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -291,6 +293,7 @@
 | ------- |
 | [0412-fizz-buzz](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0657-robot-return-to-origin) |
+| [0832-flipping-an-image](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0832-flipping-an-image) |
 | [1603-design-parking-system](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1603-design-parking-system) |
 | [1920-build-array-from-permutation](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
@@ -320,6 +323,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0832-flipping-an-image) |
 | [1572-matrix-diagonal-sum](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1672-richest-customer-wealth) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -327,6 +331,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0136-single-number) |
+| [0832-flipping-an-image](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0832-flipping-an-image) |
 ## Dynamic Programming
 |  |
 | ------- |
