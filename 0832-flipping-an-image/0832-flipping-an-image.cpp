@@ -10,14 +10,16 @@ public:
                 int temp=image[i][p];
                 image[i][p]=image[i][q];
                 image[i][q]=temp;
+                if(image[i][p]==1) image[i][p]=0;
+                else image[i][p]=1;
+                if(image[i][q]==1) image[i][q]=0;
+                else image[i][q]=1;
                 p++;
                 q--;
             }
-        }
-        for(int i=0;i<n;i++){
-            for(int j=0;j<n;j++){
-                if(image[i][j]==0) image[i][j]=1;
-                else image[i][j]=0;
+            if(n%2!=0){
+                if(image[i][n/2]==0) image[i][n/2]=1;
+                else image[i][n/2]=0;
             }
         }
         return image;
