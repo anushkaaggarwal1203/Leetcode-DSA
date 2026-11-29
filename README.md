@@ -98,6 +98,7 @@
 | [1470-shuffle-the-array](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [1528-shuffle-string](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1528-shuffle-string) |
+| [1572-matrix-diagonal-sum](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1672-richest-customer-wealth) |
 | [1773-count-items-matching-a-rule](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1773-count-items-matching-a-rule) |
@@ -319,6 +320,7 @@
 ## Matrix
 |  |
 | ------- |
+| [1572-matrix-diagonal-sum](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1672-richest-customer-wealth) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Bit Manipulation
