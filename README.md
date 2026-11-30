@@ -129,6 +129,7 @@
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [1603-design-parking-system](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1603-design-parking-system) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## String
 |  |
@@ -148,6 +149,7 @@
 | [1108-defanging-an-ip-address](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1108-defanging-an-ip-address) |
 | [1528-shuffle-string](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1768-merge-strings-alternately](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1768-merge-strings-alternately) |
 | [1773-count-items-matching-a-rule](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1773-count-items-matching-a-rule) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
