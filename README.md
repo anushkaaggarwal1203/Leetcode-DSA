@@ -93,6 +93,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0704-binary-search](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0832-flipping-an-image) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -362,6 +363,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0704-binary-search](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0704-binary-search) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Graph Theory
