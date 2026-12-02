@@ -112,6 +112,7 @@
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3921-score-validator](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3921-score-validator) |
@@ -132,6 +133,7 @@
 | [1603-design-parking-system](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1603-design-parking-system) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 ## String
 |  |
 | ------- |
@@ -158,6 +160,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3019-number-of-changing-keys](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/3019-number-of-changing-keys) |
