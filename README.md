@@ -111,6 +111,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
@@ -160,6 +161,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
@@ -377,4 +379,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/0509-fibonacci-number) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/anushkaaggarwal1203/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
